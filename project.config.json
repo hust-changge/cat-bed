@@ -1,0 +1,21 @@
+{
+  "projectname": "猫睡床我睡哪",
+  "description": "猫睡床，我睡哪 · 单指滑动益智小游戏",
+  "appid": "touristappid",
+  "compileType": "game",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "tools" },
+      { "type": "file", "value": "微信扫码试玩.png" },
+      { "type": "folder", "value": "tests" },
+      { "type": "file", "value": "index.html" },
+      { "type": "file", "value": "preview.js" },
+      { "type": "file", "value": "README.md" }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>微信扫码试玩 · 猫睡床，我睡哪？</title>
+<style>
+@font-face{font-family:SleepTitle;src:url('../assets/title.ttf')}
+*{box-sizing:border-box}
+body{margin:0;display:grid;min-height:100vh;place-items:center;color:#fff3da;text-align:center;font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:repeating-linear-gradient(90deg,transparent 0 26px,#8080c011 26px 44px),linear-gradient(#252749,#484879)}
+main{padding:24px 0;display:grid;justify-items:center}
+h1{font:clamp(25px,8.5vw,37px) SleepTitle,sans-serif;margin:0 0 12px;font-weight:normal;text-shadow:0 4px 0 #281d3d;-webkit-text-stroke:1px}
+b{color:#ffd067;font-weight:inherit}
+canvas{display:block;width:min(81vw,350px);height:auto;margin-bottom:-12px;z-index:1;pointer-events:none}
+p{font-size:1rem;line-height:1.6;margin:0 0 9px;color:#e4e4ff}
+a{color:#fff5dc;font-size:1.25rem;font-weight:bold;text-decoration:none;display:block;outline-offset:8px}
+small{color:#e4e4ff;margin-top:8px;font-size:14px}
+img{display:block;width:min(80vw,376px,55vh);min-width:min(235px,80vw);aspect-ratio:1;margin:0 auto 25px;image-rendering:pixelated;border-radius:20px;box-shadow:0 0 0 4px #382741,0 7px 0 4px #1b193766}
+</style>
+</head>
+<body>
+<main>
+<h1>猫睡床，<b>我睡哪？</b></h1>
+<p>全 48 关 · 从第 13 关开始挑战</p>
+<canvas width="1050" height="264" aria-hidden="true"></canvas>
+<a href="https://runjs.work/s/237e18638a"><img src="../微信扫码试玩.png" alt="猫睡床，我睡哪？48 关试玩二维码">微信扫一扫，免登录试玩</a>
+<small>预计有效至 12 月 26 日 22:27（北京时间）</small>
+</main>
+<script src="../js/paint.js"></script>
+<script src="../js/cats.js"></script>
+<script>
+const ctx=document.querySelector('canvas').getContext('2d')
+ctx.scale(3,3)
+const p=CatPaint(ctx)
+const boxed={skin:'calico',w:2,h:1,axis:'x'}
+CatDraw(p,{skin:'rabbit',axis:'fixed',w:1,h:1},3,16,60,0,false,0)
+CatDraw(p,{skin:'ginger',w:2,h:1},66,7,71,0,false,1)
+CatDraw(p,boxed,214,10,66,0,false,0)
+CatDraw.badge(p,boxed,214,10,66)
+</script>
+</body>
+</html>

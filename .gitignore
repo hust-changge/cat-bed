@@ -1,0 +1,10 @@
+# Machine-local WeChat Developer Tools settings
+/project.private.config.json
+
+# Local environment and dependencies
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+*.log
