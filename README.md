@@ -15,9 +15,9 @@
 
 ## 手机微信试玩
 
-在微信里扫 [48 关临时试玩码](微信扫码试玩.png) 或打开 [手机试玩页](https://runjs.work/s/237e18638a)。持链接即可玩，支持手机流量，电脑可以关机。双击 `tools/phone.html` 可展示扫码卡片。
+在微信里扫 [48 关试玩码](微信扫码试玩.png) 或打开 [手机试玩页](https://hust-changge.github.io/cat-bed/)。持链接即可玩，支持手机流量，电脑可以关机。双击 `tools/phone.html` 可展示扫码卡片。
 
-本次使用 [RunJS 临时预览](https://runjs.work/mcp)，预计于北京时间 2026 年 12 月 26 日 22:27 到期。新试玩页首次从第 13 关开始，点关号可直接进入任意关。成绩保存在当前浏览器里，旧版 HTMLShare 上的记录不会跨域转移。完整离线版和微信小游戏在没有存档时从第 1 关开始。
+网页由 GitHub Pages 从 `gh-pages` 分支根目录发布。首次打开从第 1 关开始，点关号可直接进入任意关。成绩保存在当前浏览器，旧站点的记录不会跨域转移。
 
 网页和原生小游戏共用同一套玩法。此二维码指向网页，正式微信小游戏预览仍需使用自己的小游戏 AppID。修改本地代码不会自动改动线上版本。
 
@@ -39,7 +39,7 @@
 
 用 `node tools/phone.js > "$HOME/Desktop/CatBed.html"` 可重新生成完整单文件版。`node tools/phone.js --runjs --start=13 > "$HOME/Desktop/CatBed-preview.html"` 生成给 RunJS 底栏预留空间的试玩版。`--start` 指定无存档时的起始关，已有存档优先。还可使用 `--share` 生成适用于 HTMLShare 的系统字体版。打包命令只写本地文件，不会上传内容。
 
-如需更新本地卡片，可在 Mac 上运行 `swift tools/qr.swift '新的 HTTPS 地址' > 微信扫码试玩.png`，同步修改本说明和 `tools/phone.html` 中的链接和到期时间。
+如需更新本地卡片，可在 Mac 上运行 `swift tools/qr.swift '新的 HTTPS 地址' > 微信扫码试玩.png`，同步修改本说明和 `tools/phone.html` 中的链接。
 
 在本目录用 Node.js 运行以下测试。第一个独立验证关卡去重、碰撞、最短步数和提示，第二个模拟微信环境，验证逻辑坐标、触摸、换章、旧存档和星星记录。模拟测试不能替代真机测试。
 
