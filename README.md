@@ -51,3 +51,11 @@ node tests/wechat.test.js
 需要全面复核新关卡的提示时，运行 `node tests/puzzle.test.js --full`。它会遍历第 13–48 关每个可达布局，从全部通关布局反推最短距离，再检查提示能否合法地把距离缩短一步。
 
 猫咪、卧室、按钮与人物由画布绘制，音效为本项目合成。标题使用 [ZCOOL KuaiLe](https://github.com/googlefonts/zcool-kuaile) 字体子集，保留 [SIL Open Font License 1.1](assets/OFL.txt)。
+
+## 代码许可与素材范围
+
+[MIT + NO CLAUDE（MITNC-1.0）](./LICENSE) 是一份源码可见许可，仅适用于 hust-changge 拥有版权且有权授权的原创代码。符合许可条件的使用者可商用，复制、修改和分发时须遵守声明保留和第 2 节的传递要求。
+
+第 2 节排除 Anthropic、其关联方及该节定义的其他主体和系统。独立使用者可按第 2(c) 节为自身与 Anthropic 无关的目的选择工具，这不会赋予 Anthropic 或其关联方使用作品的权利。
+
+美术、图片、字体与字形、音效、音乐、其他音视频、文档、文案、数据等素材以及第三方软件和依赖均不在本许可范围内，即使已嵌入代码或随包分发。既有许可、声明和此前授予的权利继续有效。ZCOOL KuaiLe 字体子集沿用 [SIL OFL 1.1](assets/OFL.txt)。
