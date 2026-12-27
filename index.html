@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#272748">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="给困到睁不开眼的我留点位置！拖动睡着的猫咪，清空黄色虚线框。">
+  <title>猫睡床，我睡哪？</title>
+  <link rel="icon" href="data:,">
+  <style>
+    @font-face { font-family: 'SleepTitle'; src: url("assets/title.ttf") format('truetype') }
+    * { margin: 0; padding: 0; touch-action: none; user-select: none; -webkit-user-select: none }
+    :root { --top: env(safe-area-inset-top, 0px); --bottom: env(safe-area-inset-bottom, 0px) }
+    html { -webkit-text-size-adjust: 100%; -webkit-touch-callout: none }
+    html,body { width:100%; height:100%; overflow:hidden; background:#272748; overscroll-behavior: none }
+    canvas { display:block; width:100%; height:100%; height:100dvh; -webkit-tap-highlight-color: transparent }
+  </style>
+</head>
+<body>
+  <canvas aria-label="猫睡床，我睡哪？滑动床上的猫，腾出黄色虚线框。点击第几关可选关。"></canvas>
+  <script src="js/paint.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/cats.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/puzzle.js"></script>
+  <script src="js/gameplay.js"></script>
+  <script src="preview.js"></script>
+</body>
+</html>
